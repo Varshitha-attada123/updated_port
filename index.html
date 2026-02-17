@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Varshitha Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+<button onclick="goTo('about')">About</button>
+<button onclick="goTo('skills')">Skills</button>
+<button onclick="goTo('projects')">Projects</button>
+<button onclick="goTo('education')">Education</button>
+<button onclick="goTo('contact')">Contact</button>
+</nav>
+
+<!-- HOME -->
+
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="section-title">About Me</h2>
+
+<div class="about-container">
+
+<div class="about-img-box">
+<img src="me.jpg" class="about-img">
+</div>
+
+<div class="about-text">
+<p>
+Hello! I'm Varshitha — an aspiring full-stack developer passionate
+about web technologies, creative problem solving, and building
+interactive projects. I love learning new tools and turning ideas
+into real applications.
+</p>
+</div>
+
+</div>
+
+</section>
+
+
+<!-- SKILLS + CERTIFICATES -->
+
+<section id="skills" class="fade">
+
+<h2>Skills & Certificates</h2>
+
+<div class="cards">
+
+<div class="card">HTML / CSS</div>
+<div class="card">JavaScript</div>
+<div class="card">Python</div>
+
+</div>
+<h3>Click certificate to view</h3>
+
+<div class="cards">
+  <div class="card cert" onclick="viewCert('cert1.jpeg')">
+    Web Development Certificate
+  </div>
+
+  <div class="card cert" onclick="viewCert('cert2.jpeg')">
+    Python Internship Certificate
+  </div>
+   <div class="card cert" onclick="viewCert('cert3.jpeg')">
+    artificial intelligence
+  </div>
+</div>
+
+<!-- Viewer -->
+<div id="viewer" class="viewer" onclick="closeViewer()">
+  <img id="certImg">
+</div>
+
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects" class="fade">
+  <h2>Projects</h2>
+
+  <div class="cards">
+
+    <a href="https://varshitha-attada123.github.io/my-portfolio/#" target="_blank" class="card-link">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Personal responsive portfolio built using HTML, CSS & JavaScript.</p>
+      </div>
+    </a>
+
+    <a href="https://travel-data-analysis-zv4cvctlbtjx8imdv4unwt.streamlit.app/" target="_blank" class="card-link">
+      <div class="card">
+        <h3>Travel accommodation</h3>
+        <p>travel accommodation for travel suugestion by data science using python</p>
+      </div>
+    </a>
+
+    <a href="https://varshitha-attada123.github.io/task4/" target="_blank" class="card-link">
+      <div class="card">
+        <h3>weather dashboard</h3>
+        <p>Application to manage weather records and performance.</p>
+      </div>
+    </a>
+
+  </div>
+</section>
+<!-- EDUCATION JOURNEY -->
+
+<section id="education">
+
+<h2>Education Journey</h2>
+
+<div class="roadmap">
+
+<svg viewBox="0 0 900 200">
+<path d="M40 150 Q300 20 600 120 T860 60"
+stroke="white"
+stroke-width="5"
+fill="none"
+stroke-dasharray="10 10"/>
+</svg>
+
+<div class="edu-circle school" onclick="showMarks('school')">
+School
+</div>
+
+<div class="edu-circle inter" onclick="showMarks('inter')">
+Intermediate
+</div>
+
+<div class="edu-circle btech" onclick="showMarks('btech')">
+B.Tech
+</div>
+
+</div>
+
+<div id="marksBox">
+Click a stage to see marks
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<form id="contactForm">
+
+<label>Name</label>
+<input type="text" id="name" required>
+
+<label>Email</label>
+<input type="email" id="email" required>
+
+<label>Message</label>
+<textarea id="message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+
+<!-- CERTIFICATE VIEWER -->
+
+<div id="viewer">
+
+<span onclick="closeViewer()">✖</span>
+<img id="certImg">
+
+</div>
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Varshitha Portfolio</h3>
+
+<p>Building my future one project at a time 🚀</p>
+
+<div class="footer-links">
+
+<a href="https://github.com/Varshitha-attada123" target="_blank">
+GitHub
+</a>
+
+<a href="https://in.linkedin.com/in/varshitha-attada-11a3b5331" target="_blank">
+LinkedIn
+</a>
+
+<a href="mailto:lavanyaattada2@gmail.com">
+Email
+</a>
+
+</div>
+
+<p class="copyright">
+© 2026 Varshitha • All Rights Reserved
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

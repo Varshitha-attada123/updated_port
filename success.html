@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Message Sent</title>
+
+<style>
+body{
+margin:0;
+height:100vh;
+overflow:hidden;
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:Arial;
+background:black;
+}
+
+/* SUCCESS CARD */
+
+.card{
+background:white;
+color:#222;
+padding:40px;
+border-radius:16px;
+width:350px;
+text-align:center;
+box-shadow:0 0 40px rgba(0,255,255,.6);
+z-index:10;
+position:relative;
+}
+
+.card h1{
+margin:10px 0;
+}
+
+button{
+margin-top:20px;
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:#2196f3;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+background:#1976d2;
+transform:scale(1.05);
+}
+
+/* FIREWORKS */
+
+.firework{
+position:absolute;
+width:5px;
+height:5px;
+border-radius:50%;
+background:transparent;
+animation:explode 1.2s ease-out infinite;
+}
+
+@keyframes explode{
+0%{
+box-shadow:0 0 0 0 yellow;
+opacity:1;
+}
+100%{
+box-shadow:
+0 -100px 0 5px red,
+70px -70px 0 5px orange,
+100px 0 0 5px yellow,
+70px 70px 0 5px green,
+0 100px 0 5px cyan,
+-70px 70px 0 5px blue,
+-100px 0 0 5px purple,
+-70px -70px 0 5px pink;
+opacity:0;
+}
+}
+
+/* multiple fireworks positions */
+
+.f1{top:20%; left:20%;}
+.f2{top:30%; right:25%; animation-delay:.5s;}
+.f3{bottom:25%; left:30%; animation-delay:1s;}
+.f4{bottom:20%; right:20%; animation-delay:1.5s;}
+
+</style>
+</head>
+
+<body>
+
+<div class="firework f1"></div>
+<div class="firework f2"></div>
+<div class="firework f3"></div>
+<div class="firework f4"></div>
+
+<div class="card">
+<div style="font-size:60px;color:#4caf50;">✔</div>
+<h1>Message Sent!</h1>
+<p>Your message was submitted successfully.</p>
+<button onclick="goBack()">Return to Portfolio</button>
+</div>
+
+<script>
+function goBack(){
+window.location.href="index.html";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,356 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#16222a,#3a6073);
+color:white;
+scroll-behavior:smooth;
+}
+
+/* NAV */
+
+nav{
+background:#111;
+padding:10px;
+position:sticky;
+top:0;
+text-align:center;
+}
+
+nav button{
+margin:5px;
+padding:10px 15px;
+border:none;
+border-radius:6px;
+background:#00bcd4;
+cursor:pointer;
+transition:.3s;
+}
+
+nav button:hover{
+background:#0097a7;
+}
+
+/* SECTION */
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+/* FADE ANIMATION */
+
+.fade{
+animation:fade 1s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(20px)}
+to{opacity:1; transform:translateY(0)}
+}
+
+/* CARDS */
+
+.cards{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+}
+
+.card{
+background:#2196f3;
+padding:20px;
+width:200px;
+border-radius:12px;
+cursor:pointer;
+transition:.3s;
+}
+
+.card:hover{
+transform:scale(1.08);
+background:#42a5f5;
+}
+
+/* EDUCATION ROADMAP */
+
+
+.roadmap{
+position:relative;
+max-width:900px;
+margin:40px auto;
+}
+
+.roadmap svg{
+width:100%;
+opacity:0.7;
+animation:fade 2s;
+}
+
+.edu-circle{
+position:absolute;
+width:120px;
+height:120px;
+border-radius:50%;
+background:linear-gradient(45deg,#ff9800,#ff5722);
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 0 15px rgba(0,0,0,0.5);
+}
+
+.edu-circle:hover{
+transform:scale(1.15);
+}
+
+/* circle positions */
+
+.school{
+top:90px;
+left:10px;
+}
+
+.inter{
+top:35px;
+left:450px;
+}
+
+.btech{
+top:-20px;
+right:-15px;
+}
+
+/* marks box */
+
+#marksBox{
+margin-top:30px;
+padding:15px;
+background:#222;
+border-radius:10px;
+font-size:18px;
+animation:fade .5s;
+}
+
+/* mobile layout */
+
+@media(max-width:768px){
+
+.edu-circle{
+position:static;
+margin:15px auto;
+}
+
+.roadmap svg{
+display:none;
+}
+
+}
+
+
+/* CONTACT */
+
+form{
+max-width:400px;
+margin:auto;
+display:flex;
+flex-direction:column;
+}
+
+label{
+text-align:left;
+margin-top:10px;
+}
+
+input,textarea{
+padding:10px;
+margin-top:5px;
+border:none;
+border-radius:6px;
+}
+
+form button{
+margin-top:15px;
+background:#00bcd4;
+border:none;
+padding:12px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* CERT VIEWER */
+
+#viewer{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,.85);
+display:none;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+}
+
+#viewer img{
+width:70%;
+border-radius:12px;
+animation:zoom .4s;
+}
+
+#viewer span{
+font-size:30px;
+cursor:pointer;
+margin-bottom:10px;
+}
+
+@keyframes zoom{
+from{transform:scale(.5)}
+to{transform:scale(1)}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.circle{
+position:static;
+margin:10px auto;
+}
+
+svg{
+display:none;
+}
+
+}
+/* ===== FOOTER ===== */
+
+footer{
+background:#111;
+padding:40px 20px;
+text-align:center;
+margin-top:40px;
+animation:fade 1s;
+}
+
+footer h3{
+margin-bottom:10px;
+}
+
+footer p{
+color:#aaa;
+}
+
+.footer-links{
+margin:20px 0;
+}
+
+.footer-links a{
+color:#00bcd4;
+margin:0 15px;
+text-decoration:none;
+font-weight:bold;
+transition:.3s;
+}
+
+.footer-links a:hover{
+color:#fff;
+transform:scale(1.2);
+}
+
+copyright{
+font-size:14px;
+color:#666;
+}
+/* ===== ABOUT SECTION — LEFT IMAGE ===== */
+
+.about-container{
+display:flex;
+align-items:center;
+justify-content:center;
+gap:50px;
+max-width:1000px;
+margin:auto;
+}
+
+/* image animation */
+
+.about-img-box{
+flex:1;
+display:flex;
+justify-content:center;
+animation:slideLeft 1s;
+}
+
+.about-img{
+width:220px;
+height:220px;
+border-radius:50%;
+object-fit:cover;
+border:5px solid white;
+box-shadow:0 0 20px rgba(0,0,0,.6);
+transition:.4s;
+animation:float 3s infinite ease-in-out;
+}
+
+.about-img:hover{
+transform:scale(1.1);
+box-shadow:0 0 30px #00e5ff;
+}
+
+/* text animation */
+
+.about-text{
+flex:2;
+font-size:18px;
+line-height:1.7;
+animation:slideRight 1s;
+}
+
+/* animations */
+
+@keyframes slideLeft{
+from{opacity:0; transform:translateX(-80px)}
+to{opacity:1; transform:translateX(0)}
+}
+
+@keyframes slideRight{
+from{opacity:0; transform:translateX(80px)}
+to{opacity:1; transform:translateX(0)}
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-12px)}
+100%{transform:translateY(0)}
+}
+
+/* mobile layout */
+
+@media(max-width:768px){
+
+.about-container{
+flex-direction:column;
+text-align:center;
+}
+
+}
+
+.viewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.9);
+  overflow: hidden;
+  cursor: grab;
+}
+
+.viewer img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(1);
+  transition: transform 0.1s;
+}
